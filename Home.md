@@ -2,5 +2,5 @@
 
 ## Deliverable A: 
 
--Exploratory Testing
--Unit Tests
+* Exploratory Testing
+* Unit Tests
